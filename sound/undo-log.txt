@@ -1,0 +1,17 @@
+06:45:49 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:1983 CG: Paste Event
+06:45:52 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:1983 CG: Paste Event
+06:48:13 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\mainform.ui.h:748 DY: Create Events
+06:48:38 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:2202 CH: Delete Events/Event Groups/Event Categories
+06:48:47 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sound to Playlist
+06:49:44 ..\..\src\propertyeditor.cpp:1508 EM: Set Name
+06:50:26 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\builddialog.ui.h:274 AG: Find Missing Sound Files
+06:50:48 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\builddialog.ui.h:274 AG: Find Missing Sound Files
+06:51:16 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist
+06:53:58 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sounds to Playlist
+06:54:15 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sound to Playlist
+06:54:16 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist
+06:54:25 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist
+06:54:29 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:2202 CH: Delete Events/Event Groups/Event Categories
+06:54:37 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sound to Playlist
+06:54:38 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist
+07:39:55 ..\..\src\categorylistview.cpp:409 CD: Move Event to Category

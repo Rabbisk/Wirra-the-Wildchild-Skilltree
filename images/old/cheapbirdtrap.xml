@@ -1,0 +1,13 @@
+﻿<?xml version="1.0"?>
+
+<Atlas>
+
+	<Texture filename="cheapbirdtrap.tex"/>
+
+	<Elements>
+
+		<Element v2="1" v1="0" u2="1" u1="0" name="cheapbirdtrap.tex"/>
+
+	</Elements>
+
+</Atlas>

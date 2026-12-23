@@ -1,0 +1,248 @@
+Warning: QPainter::begin: Paint device returned engine == 0, type: 1
+Warning: QPainter::setPen: Painter not active
+Warning: QPainter::setBrush: Painter not active
+Warning: QPainter::setRenderHint: Painter must be active to set rendering hints
+Warning: QPainter::setPen: Painter not active
+Debug: "06:45:49 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:1983 CG: Paste Event" 
+Debug: "06:45:52 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:1983 CG: Paste Event" 
+Debug: "06:48:13 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\mainform.ui.h:748 DY: Create Events" 
+Debug: "06:48:38 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:2202 CH: Delete Events/Event Groups/Event Categories" 
+Debug: "06:48:47 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sound to Playlist" 
+Debug: "06:49:44 ..\..\src\propertyeditor.cpp:1508 EM: Set Name" 
+Debug: "06:50:26 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\builddialog.ui.h:274 AG: Find Missing Sound Files" 
+Debug: Error : Build failed : Couldn't cache details for '..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction (1)\wildchild\01-Clay_Hound_Distant_01.wav'.
+Debug: 
+Building project 'bone_thread'...
+Debug: Building project C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev...
+Debug: Unique sound defs 2/12
+Debug: Retrieving sound file info...
+Debug: Error! Length wasn't cached for sound file ..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction (1)\wildchild\05-Clay_Hound_Distant_05.wav
+Debug: Error : Build failed : An error occurred while writing 'C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev'.
+Debug: 
+The following errors and warnings were detected:
+Error : Build failed : Couldn't cache details for '..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction (1)\wildchild\01-Clay_Hound_Distant_01.wav'.
+Error : Build failed : An error occurred while writing 'C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev'.
+Debug: 
+Summary of build:
+FAIL   : C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together/mods/wirra_wildchild_skilltree_addon/sound/bone_thread.fev
+Debug: "06:50:48 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\builddialog.ui.h:274 AG: Find Missing Sound Files" 
+Debug: Error : Build failed : Couldn't cache details for '..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction (1)\wildchild\01-Clay_Hound_Distant_01.wav'.
+Debug: 
+Building project 'bone_thread'...
+Debug: Building project C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev...
+Debug: Unique sound defs 2/12
+Debug: Retrieving sound file info...
+Debug: Error! Length wasn't cached for sound file ..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction (1)\wildchild\05-Clay_Hound_Distant_05.wav
+Debug: Error : Build failed : An error occurred while writing 'C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev'.
+Debug: 
+The following errors and warnings were detected:
+Error : Build failed : Couldn't cache details for '..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction (1)\wildchild\01-Clay_Hound_Distant_01.wav'.
+Error : Build failed : An error occurred while writing 'C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev'.
+Debug: 
+Summary of build:
+FAIL   : C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together/mods/wirra_wildchild_skilltree_addon/sound/bone_thread.fev
+Debug: "06:51:16 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist" 
+Debug: "06:53:58 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sounds to Playlist" 
+Debug: "06:54:15 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sound to Playlist" 
+Debug: "06:54:16 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist" 
+Debug: "06:54:25 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist" 
+Debug: "06:54:29 c:\anthill_jobs\job504524\fmod4\tools\fmod_designer\src\eventform.ui.h:2202 CH: Delete Events/Event Groups/Event Categories" 
+Debug: "06:54:37 ..\..\src\simpleeventcontroller.cpp:1734 IS: Add Sound to Playlist" 
+Debug: "06:54:38 ..\..\src\simpleeventcontroller.cpp:1310 IR: Remove Sounds from Playlist" 
+Debug: 
+Building project 'bone_thread'...
+Debug: Building project C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev...
+Debug: Unique sound defs 2/11
+Debug: Retrieving sound file info...
+Debug: Retrieving reverb info...
+Debug: FEV file written ok
+Debug: Unique Envelope Points: 0 of 0
+Debug: Unique Strings: 643 characters of 643
+Debug: Caching sound file details for ''...
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_01.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_02.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_03.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_04.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_05.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_06.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_07.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_08.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_09.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_10.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_0.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_1.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_2.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_0.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_1.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_2.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_3.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\01-01-Stalker_VO_13.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\02-01-Stalker_VO_6.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\03-02-Stalker_VO_2.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\04-03-Stalker_VO_6.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\05-04-Stalker_VO_8.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\06-05-Stalker_VO_9.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\01-01-Skeleton Death Bone Hit - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\03-03-Skeleton Death Bone Shatter 2 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\01-Skeleton Footstep - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\02-Skeleton Footstep 2 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\03-Skeleton Footstep 3 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\04-Skeleton Footstep 4 - QuickSounds.com (1).wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\05-Skeleton Footstep 4 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-01.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-02.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-03.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-04.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-01.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-02.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\glacial_howl.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\ocarina.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_01.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_02.wav
+Debug: Building 'bone_thread.fsb'
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_02.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_01.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_03.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_04.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_05.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_06.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_07.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_08.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_09.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_10.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_0.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_1.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_2.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_0.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_1.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_2.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_3.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\02-01-Stalker_VO_6.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\01-01-Stalker_VO_13.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\03-02-Stalker_VO_2.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\04-03-Stalker_VO_6.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\05-04-Stalker_VO_8.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\01-01-Skeleton Death Bone Hit - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\06-05-Stalker_VO_9.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\03-03-Skeleton Death Bone Shatter 2 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\01-Skeleton Footstep - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\02-Skeleton Footstep 2 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\03-Skeleton Footstep 3 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\04-Skeleton Footstep 4 - QuickSounds.com (1).wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\05-Skeleton Footstep 4 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-01.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-02.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-03.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-04.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-01.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-02.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\glacial_howl.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\ocarina.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_01.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_02.wav
+Debug: Writing FSB...
+Debug: Finished building FSB
+Debug: 
+Debug: 
+Summary of build:
+SUCCESS: C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together/mods/wirra_wildchild_skilltree_addon/sound/bone_thread.fev
+SUCCESS: bone_thread.fsb
+Debug: "07:39:55 ..\..\src\categorylistview.cpp:409 CD: Move Event to Category" 
+Debug: 
+Building project 'bone_thread'...
+Debug: Building project C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\bone_thread.fev...
+Debug: Unique sound defs 2/11
+Debug: Retrieving sound file info...
+Debug: Retrieving reverb info...
+Debug: FEV file written ok
+Debug: Unique Envelope Points: 0 of 0
+Debug: Unique Strings: 643 characters of 643
+Debug: Caching sound file details for ''...
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_01.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_02.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_03.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_04.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_05.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_06.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_07.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_08.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_09.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_10.ogg
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_0.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_1.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_2.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_0.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_1.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_2.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_3.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\01-01-Stalker_VO_13.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\02-01-Stalker_VO_6.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\03-02-Stalker_VO_2.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\04-03-Stalker_VO_6.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\05-04-Stalker_VO_8.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\06-05-Stalker_VO_9.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\01-01-Skeleton Death Bone Hit - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\03-03-Skeleton Death Bone Shatter 2 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\01-Skeleton Footstep - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\02-Skeleton Footstep 2 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\03-Skeleton Footstep 3 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\04-Skeleton Footstep 4 - QuickSounds.com (1).wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\05-Skeleton Footstep 4 - QuickSounds.com.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-01.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-02.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-03.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-04.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-01.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-02.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\glacial_howl.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\ocarina.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_01.wav
+Debug: ..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_02.wav
+Debug: Building 'bone_thread.fsb'
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_02.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_01.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_03.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_04.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_05.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_06.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_07.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_08.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_09.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\Clay_Hound_Distant_10.ogg
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_0.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_1.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_attack\bone_thread_attack_2.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_0.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_1.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_2.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_small_attack\bone_thread_small_attack_3.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\02-01-Stalker_VO_6.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\01-01-Stalker_VO_13.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\04-03-Stalker_VO_6.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\03-02-Stalker_VO_2.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\05-04-Stalker_VO_8.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\01-01-Skeleton Death Bone Hit - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_thread_talk\06-05-Stalker_VO_9.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\01-Skeleton Footstep - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_hit\03-03-Skeleton Death Bone Shatter 2 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\03-Skeleton Footstep 3 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\02-Skeleton Footstep 2 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\04-Skeleton Footstep 4 - QuickSounds.com (1).wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\bone_whip_repair\05-Skeleton Footstep 4 - QuickSounds.com.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-01.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-02.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-03.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\flame\flame-04.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-01.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\bone_thread\whistle\whistle-02.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\glacial_howl.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\desktop\dst-moodding\sound\ocarina.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_01.wav
+Debug: Encoded C:\Program Files (x86)\Steam\steamapps\common\Don't Starve Together\mods\wirra_wildchild_skilltree_addon\sound\..\..\..\..\..\..\..\..\users\wyatt\downloads\audio_extraction\dontstarve_project\sfx\objects\Clay_dogwhistle_V4_02.wav
+Debug: Writing FSB...
+Debug: Finished building FSB
+Debug: 
+Debug: 
+Summary of build:
+SUCCESS: C:/Program Files (x86)/Steam/steamapps/common/Don't Starve Together/mods/wirra_wildchild_skilltree_addon/sound/bone_thread.fev
+SUCCESS: bone_thread.fsb

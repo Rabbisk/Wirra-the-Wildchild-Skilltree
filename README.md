@@ -1,2 +1,2 @@
 # Wirra the Wildchild Skilltree
-I made a skilltree for my favriote character
+This is a SkillTree I made for my favorite modded character! Sadly, some configs from the original mod don't work, mainly the hound stats; the reason for this is balance changes, because some hounds, if their damage were to be modified, could easily do 80+, and modded hounds could have 2k HP. Also, hello, FurryEsk! A lot of this is VERY scuffed lol. Ended up needing to replace files or do things in an unconventional way to make some skill tree perks work; hope you enjoy going through it!
